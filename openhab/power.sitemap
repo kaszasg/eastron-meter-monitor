@@ -1,0 +1,110 @@
+sitemap power label="Power-Meter" {
+  Frame {
+    Text label="Charts" icon="none" {
+      Text label="Voltage L1" icon="none" {
+        Frame { Text item=p_voltage_l1 }
+        Frame { Chart item=p_voltage_l1 period=h refresh=60000 }
+        Frame { Chart item=p_voltage_l1 period=D refresh=60000 }
+        Frame { Chart item=p_voltage_l1 period=W refresh=60000 }
+        Frame { Chart item=p_voltage_l1 period=M refresh=60000 }
+        Frame { Chart item=p_voltage_l1 period=Y refresh=60000 }
+      }
+      Text label="Voltage L2" icon="none" {
+        Frame { Text item=p_voltage_l2 }
+        Frame { Chart item=p_voltage_l2 period=h refresh=60000 }
+        Frame { Chart item=p_voltage_l2 period=D refresh=60000 }
+        Frame { Chart item=p_voltage_l2 period=W refresh=60000 }
+        Frame { Chart item=p_voltage_l2 period=M refresh=60000 }
+        Frame { Chart item=p_voltage_l2 period=Y refresh=60000 }
+      }
+      Text label="Voltage L3" icon="none" {
+        Frame { Text item=p_voltage_l3 }
+        Frame { Chart item=p_voltage_l3 period=h refresh=60000 }
+        Frame { Chart item=p_voltage_l3 period=D refresh=60000 }
+        Frame { Chart item=p_voltage_l3 period=W refresh=60000 }
+        Frame { Chart item=p_voltage_l3 period=M refresh=60000 }
+        Frame { Chart item=p_voltage_l3 period=Y refresh=60000 }
+      }
+      Text label="Current L1" icon="none" {
+        Frame { Text item=p_current_l1 }
+        Frame { Chart item=p_current_l1 period=h refresh=60000 }
+        Frame { Chart item=p_current_l1 period=D refresh=60000 }
+        Frame { Chart item=p_current_l1 period=W refresh=60000 }
+        Frame { Chart item=p_current_l1 period=M refresh=60000 }
+        Frame { Chart item=p_current_l1 period=Y refresh=60000 }
+      }
+      Text label="Current L2" icon="none" {
+        Frame { Text item=p_current_l2 }
+        Frame { Chart item=p_current_l2 period=h refresh=60000 }
+        Frame { Chart item=p_current_l2 period=D refresh=60000 }
+        Frame { Chart item=p_current_l2 period=W refresh=60000 }
+        Frame { Chart item=p_current_l2 period=M refresh=60000 }
+        Frame { Chart item=p_current_l2 period=Y refresh=60000 }
+      }
+      Text label="Current L3" icon="none" {
+        Frame { Text item=p_current_l3 }
+        Frame { Chart item=p_current_l3 period=h refresh=60000 }
+        Frame { Chart item=p_current_l3 period=D refresh=60000 }
+        Frame { Chart item=p_current_l3 period=W refresh=60000 }
+        Frame { Chart item=p_current_l3 period=M refresh=60000 }
+        Frame { Chart item=p_current_l3 period=Y refresh=60000 }
+      }
+      Text label="Power L1" icon="none" {
+        Frame { Text item=p_power_l1 }
+        Frame { Chart item=p_power_l1 period=h refresh=60000 }
+        Frame { Chart item=p_power_l1 period=D refresh=60000 }
+        Frame { Chart item=p_power_l1 period=W refresh=60000 }
+        Frame { Chart item=p_power_l1 period=M refresh=60000 }
+        Frame { Chart item=p_power_l1 period=Y refresh=60000 }
+      }
+      Text label="Power L2" icon="none" {
+        Frame { Text item=p_power_l2 }
+        Frame { Chart item=p_power_l2 period=h refresh=60000 }
+        Frame { Chart item=p_power_l2 period=D refresh=60000 }
+        Frame { Chart item=p_power_l2 period=W refresh=60000 }
+        Frame { Chart item=p_power_l2 period=M refresh=60000 }
+        Frame { Chart item=p_power_l2 period=Y refresh=60000 }
+      }
+      Text label="Power L3" icon="none" {
+        Frame { Text item=p_power_l3 }
+        Frame { Chart item=p_power_l3 period=h refresh=60000 }
+        Frame { Chart item=p_power_l3 period=D refresh=60000 }
+        Frame { Chart item=p_power_l3 period=W refresh=60000 }
+        Frame { Chart item=p_power_l3 period=M refresh=60000 }
+        Frame { Chart item=p_power_l3 period=Y refresh=60000 }
+      }
+      Text label="Total Power" icon="none" {
+        Frame { Text item=p_power_total }
+        Frame { Chart item=p_power_total period=h refresh=60000 }
+        Frame { Chart item=p_power_total period=D refresh=60000 }
+        Frame { Chart item=p_power_total period=W refresh=60000 }
+        Frame { Chart item=p_power_total period=M refresh=60000 }
+        Frame { Chart item=p_power_total period=Y refresh=60000 }
+      }
+      Text label="Import Energy" icon="none" {
+        Frame { Text item=p_energy_import }
+        Frame { Chart item=p_energy_import period=D refresh=60000 }
+        Frame { Chart item=p_energy_import period=W refresh=60000 }
+        Frame { Chart item=p_energy_import period=M refresh=60000 }
+        Frame { Chart item=p_energy_import period=Y refresh=60000 }
+      }
+      Text label="Export Energy" icon="none" {
+        Frame { Text item=p_energy_export }
+        Frame { Chart item=p_energy_export period=D refresh=60000 }
+        Frame { Chart item=p_energy_export period=W refresh=60000 }
+        Frame { Chart item=p_energy_export period=M refresh=60000 }
+        Frame { Chart item=p_energy_export period=Y refresh=60000 }
+      }
+      Text label="Total Energy" icon="none" {
+        Frame { Text item=p_energy_total }
+        Frame { Chart item=p_energy_total period=D refresh=60000 }
+        Frame { Chart item=p_energy_total period=W refresh=60000 }
+        Frame { Chart item=p_energy_total period=M refresh=60000 }
+        Frame { Chart item=p_energy_total period=Y refresh=60000 }
+      }
+    }
+  }
+  Frame {
+    Group item=p_meter label="Status" icon="none"
+  }
+}

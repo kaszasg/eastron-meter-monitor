@@ -1,0 +1,14 @@
+[Unit]
+Description=SDM630 Power Meter Monitor
+After=network.target
+
+[Service]
+Type=notify
+WorkingDirectory=/opt/bas
+ExecStart=/opt/bas/Power
+Restart=always
+RestartSec=10
+SyslogIdentifier=power
+
+[Install]
+WantedBy=multi-user.target

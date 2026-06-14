@@ -1,0 +1,19 @@
+Group p_meter   "Power Meter"
+Group p_voltage "Voltage"
+Group p_current "Current"
+Group p_power   "Power"
+Group p_energy  "Energy"
+
+Number p_voltage_l1   "Voltage L1 [%.1f V]"     (p_meter,p_voltage)
+Number p_voltage_l2   "Voltage L2 [%.1f V]"     (p_meter,p_voltage)
+Number p_voltage_l3   "Voltage L3 [%.1f V]"     (p_meter,p_voltage)
+Number p_current_l1   "Current L1 [%.2f A]"     (p_meter,p_current)
+Number p_current_l2   "Current L2 [%.2f A]"     (p_meter,p_current)
+Number p_current_l3   "Current L3 [%.2f A]"     (p_meter,p_current)
+Number p_power_l1     "Power L1 [%.1f W]"       (p_meter,p_power)
+Number p_power_l2     "Power L2 [%.1f W]"       (p_meter,p_power)
+Number p_power_l3     "Power L3 [%.1f W]"       (p_meter,p_power)
+Number p_power_total  "Total Power [%.1f W]"    (p_meter,p_power)
+Number p_energy_import "Import Energy [%.2f kWh]" (p_meter,p_energy)
+Number p_energy_export "Export Energy [%.2f kWh]" (p_meter,p_energy)
+Number p_energy_total  "Total Energy [%.2f kWh]"  (p_meter,p_energy)
